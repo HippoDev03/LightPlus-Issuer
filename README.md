@@ -25,7 +25,10 @@ A Simple Plugin that Adds Functions to Light Blocks in Survival
 ```yml
 grant_recipes_on_login: true
 messages:
-  action_bar_level_set: "Set to %level% Level"
+  action_bar_level_set: "<green>Set to <yellow>%level%</yellow> level"
+  command_usage: "<red>Usage: /lightplus reload"
+  command_no_permission: "<red>You do not have permission to use this command."
+  command_reloaded: "<green>LightPlus config reloaded."
 ```
 
 
